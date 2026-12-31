@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+:root{color-scheme:light dark}
+body{width:240px;font:14px system-ui,sans-serif;margin:12px}
+label{display:block;margin-bottom:10px}
+select{display:block;width:100%;margin-top:4px;font:inherit}
+small{display:block;margin-top:6px;opacity:.65}small.credit{font-size:9px;opacity:.45;text-align:right}a{color:inherit}
+</style>
+<label><input type="checkbox" id="enabled"> <span data-t="enabled"></span></label>
+<label><input type="checkbox" id="highlight"> <span data-t="highlight"></span></label>
+<label><span data-t="lang"></span><select id="lang"></select></label>
+<label><span data-t="target"></span><select id="target"></select></label>
+<label><span data-t="dollar"></span><select id="dollar"></select></label>
+<small id="date"></small>
+<small class="credit"><a href="https://www.exchangerate-api.com" target="_blank">Rates By Exchange Rate API</a></small>
+<script src="i18n.js"></script>
+<script src="popup.js"></script>
